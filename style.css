@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(232, 101, 81);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    
+}
+#first{
+    background-color: rgb(86, 33, 23);
+    margin-top: 80px;
+    width: 600px;
+    height: 550px;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    border-radius: 4px;
+    
+    
+}
+#firstName,#dob,#email,#btn,#phnno{
+    text-align: left;
+  margin-bottom: 15px;
+}
+#btn{
+    border-radius: 6px;
+    background-color: beige;
+}
+#submit{
+    height: 20px;
+    width: 60px
+}
+#agree{
+    height: 15px;
+    width: 15px
+}
+label {
+  text-align: right;
+  margin-right: 10px;
+}
